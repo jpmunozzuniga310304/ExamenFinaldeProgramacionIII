@@ -1,0 +1,120 @@
+DEBUG - 2025-03-09 10:50:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-03-09 10:50:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-03-09 10:50:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-03-09 10:50:50 --> ArgumentCountError: Too few arguments to function App\Controllers\Unidades::editar(), 1 passed in C:\wamp64\www\SegundoproyectodeprogramacionIII\system\CodeIgniter.php on line 933 and exactly 6 expected
+[Method: GET, Route: unidades/editar/20]
+in APPPATH\Controllers\Unidades.php on line 61.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Unidades->editar('20')
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Unidades))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-03-09 10:50:53 --> ArgumentCountError: Too few arguments to function App\Controllers\Unidades::editar(), 1 passed in C:\wamp64\www\SegundoproyectodeprogramacionIII\system\CodeIgniter.php on line 933 and exactly 6 expected
+[Method: GET, Route: unidades/editar/21]
+in APPPATH\Controllers\Unidades.php on line 61.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Unidades->editar('21')
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Unidades))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-03-09 10:50:56 --> ArgumentCountError: Too few arguments to function App\Controllers\Unidades::editar(), 1 passed in C:\wamp64\www\SegundoproyectodeprogramacionIII\system\CodeIgniter.php on line 933 and exactly 6 expected
+[Method: GET, Route: unidades/editar/22]
+in APPPATH\Controllers\Unidades.php on line 61.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Unidades->editar('22')
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Unidades))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-03-09 10:50:59 --> ArgumentCountError: Too few arguments to function App\Controllers\Unidades::editar(), 1 passed in C:\wamp64\www\SegundoproyectodeprogramacionIII\system\CodeIgniter.php on line 933 and exactly 6 expected
+[Method: GET, Route: unidades/editar/25]
+in APPPATH\Controllers\Unidades.php on line 61.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Unidades->editar('25')
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Unidades))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-03-09 10:51:01 --> ArgumentCountError: Too few arguments to function App\Controllers\Unidades::editar(), 1 passed in C:\wamp64\www\SegundoproyectodeprogramacionIII\system\CodeIgniter.php on line 933 and exactly 6 expected
+[Method: GET, Route: unidades/editar/26]
+in APPPATH\Controllers\Unidades.php on line 61.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Unidades->editar('26')
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Unidades))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-03-09 10:51:03 --> ArgumentCountError: Too few arguments to function App\Controllers\Unidades::editar(), 1 passed in C:\wamp64\www\SegundoproyectodeprogramacionIII\system\CodeIgniter.php on line 933 and exactly 6 expected
+[Method: GET, Route: unidades/editar/27]
+in APPPATH\Controllers\Unidades.php on line 61.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Unidades->editar('27')
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Unidades))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-03-09 10:51:06 --> ArgumentCountError: Too few arguments to function App\Controllers\Unidades::editar(), 1 passed in C:\wamp64\www\SegundoproyectodeprogramacionIII\system\CodeIgniter.php on line 933 and exactly 6 expected
+[Method: GET, Route: unidades/editar/28]
+in APPPATH\Controllers\Unidades.php on line 61.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Unidades->editar('28')
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Unidades))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-03-09 10:51:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-03-09 10:51:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-03-09 10:51:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-03-09 10:51:44 --> ArgumentCountError: Too few arguments to function App\Controllers\Categorias::editar(), 1 passed in C:\wamp64\www\SegundoproyectodeprogramacionIII\system\CodeIgniter.php on line 933 and exactly 5 expected
+[Method: GET, Route: categorias/editar/12]
+in APPPATH\Controllers\Categorias.php on line 59.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Categorias->editar('12')
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Categorias))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-03-09 10:51:47 --> ArgumentCountError: Too few arguments to function App\Controllers\Categorias::editar(), 1 passed in C:\wamp64\www\SegundoproyectodeprogramacionIII\system\CodeIgniter.php on line 933 and exactly 5 expected
+[Method: GET, Route: categorias/editar/13]
+in APPPATH\Controllers\Categorias.php on line 59.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Categorias->editar('13')
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Categorias))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-03-09 10:51:50 --> ArgumentCountError: Too few arguments to function App\Controllers\Categorias::editar(), 1 passed in C:\wamp64\www\SegundoproyectodeprogramacionIII\system\CodeIgniter.php on line 933 and exactly 5 expected
+[Method: GET, Route: categorias/editar/14]
+in APPPATH\Controllers\Categorias.php on line 59.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Categorias->editar('14')
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Categorias))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-03-09 10:51:52 --> ArgumentCountError: Too few arguments to function App\Controllers\Categorias::editar(), 1 passed in C:\wamp64\www\SegundoproyectodeprogramacionIII\system\CodeIgniter.php on line 933 and exactly 5 expected
+[Method: GET, Route: categorias/editar/15]
+in APPPATH\Controllers\Categorias.php on line 59.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Categorias->editar('15')
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Categorias))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-03-09 10:51:54 --> ArgumentCountError: Too few arguments to function App\Controllers\Categorias::editar(), 1 passed in C:\wamp64\www\SegundoproyectodeprogramacionIII\system\CodeIgniter.php on line 933 and exactly 5 expected
+[Method: GET, Route: categorias/editar/17]
+in APPPATH\Controllers\Categorias.php on line 59.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Categorias->editar('17')
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Categorias))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-03-09 10:52:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-03-09 10:52:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-03-09 10:52:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-03-09 10:56:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-03-09 10:56:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-03-09 10:56:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
